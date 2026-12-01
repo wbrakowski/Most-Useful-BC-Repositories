@@ -194,14 +194,14 @@ Data Editor extension that allows you to change and delete information from any 
 ![GitHub stars](https://img.shields.io/github/stars/wbrakowski/Record-Deletion-Tool?style=social)
 > 🧑‍💻 By [Waldemar Brakowski](https://github.com/wbrakowski)
 
-This tool can be used to remove transactional data from a company in Business Central.
+This tool can be used to remove transactional data from a company in Business Central, with a table relation check, JSON backups with restore and a deletion log. It can also anonymize personal data (names, addresses, e-mail addresses, phone numbers, bank data) in a sandbox copied from production, consistently across all tables, manually or automatically after an environment copy.
 
 ### **[Admin Toolbox OnPrem](https://github.com/wbrakowski/Admin-Toolbox-OnPrem)**
 
 ![GitHub stars](https://img.shields.io/github/stars/wbrakowski/Admin-Toolbox-OnPrem?style=social)
 > 🧑‍💻 By [Waldemar Brakowski](https://github.com/wbrakowski)
 
-The Admin Toolbox is a Business central App. It can delete and edit records, view license information and import licenses, hyperlinks to informational tables.
+The Admin Toolbox is a Business Central OnPrem app. It can delete, edit and anonymize records, back up and restore tables, keeps an audit log with field changes, shows license information, imports licenses and links to informational tables.
 
 ### **[Gordon](https://eos-solutions.github.io/Gordon)**
 
