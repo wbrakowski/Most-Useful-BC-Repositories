@@ -203,6 +203,13 @@ This tool can be used to remove transactional data from a company in Business Ce
 
 The Admin Toolbox is a Business Central OnPrem app. It can delete, edit and anonymize records, back up and restore tables, keeps an audit log with field changes, shows license information, imports licenses and links to informational tables.
 
+### **[Repro Kit](https://github.com/wbrakowski/Repro-Kit)**
+
+![GitHub stars](https://img.shields.io/github/stars/wbrakowski/Repro-Kit?style=social)
+> 🧑‍💻 By [Waldemar Brakowski](https://github.com/wbrakowski)
+
+Repro Kit reproduces an error from one Business Central environment in another one. You pick a record, for example a sales order, and the app collects it together with everything it needs (lines, customer, items, setup, posting groups, number series, dimensions, data of installed apps). The result is a kit file that you import into a new, separate company in a local container or a sandbox. Another version, another country or missing apps only produce warnings, and the company is deleted again when you are done.
+
 ### **[Gordon](https://eos-solutions.github.io/Gordon)**
 
 ![GitHub stars](https://img.shields.io/github/stars/EOS-Solutions/Gordon?style=social)
