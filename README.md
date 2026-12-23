@@ -1053,6 +1053,13 @@ This Repo will have sample code covered during #NAVBCOpenDiscussion.
 ![GitHub stars](https://img.shields.io/github/stars/MicrosoftLearning/MB-820-Business-Central-Developer-Certification?style=social)
 > 🧑‍💻 By [Microsoft Learning](https://github.com/MicrosoftLearning)
 
+### **[TryAL Tasks](https://github.com/tryal-dev/tasks)**
+
+![GitHub stars](https://img.shields.io/github/stars/tryal-dev/tasks?style=social)
+> 🧑‍💻 By [Volodymyr Dvernytskyi](https://github.com/Drakonian)
+
+Practice tasks for [tryal.dev](https://tryal.dev/), a free website for learning AL. You write the code in your browser and automated tests on a real Business Central server check whether it works. New tasks can be contributed via pull request.
+
 ## Books
 
 ### **[Automated Testing in Microsoft Dynamics 365 Business Central](https://github.com/PacktPublishing/Automated-Testing-in-Microsoft-Dynamics-365-Business-Central)**
