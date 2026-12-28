@@ -178,6 +178,20 @@ Sentinel acts as a vigilant 'sentinel' for your business, ensuring key processes
 
 Comprehensive list and documentation of Business Central telemetry event IDs for monitoring and troubleshooting.
 
+### **[BC Code Atlas](https://github.com/StefanMaron/bc-code-atlas)**
+
+![GitHub stars](https://img.shields.io/github/stars/StefanMaron/bc-code-atlas?style=social)
+> 🧑‍💻 By [Stefan Maron](https://github.com/StefanMaron)
+
+Search Business Central source code and documentation together to trace dependencies before changing or reviewing AL code.
+
+### **[MSDyn365BC Sandbox Code History](https://github.com/StefanMaron/MSDyn365BC.Sandbox.Code.History)**
+
+![GitHub stars](https://img.shields.io/github/stars/StefanMaron/MSDyn365BC.Sandbox.Code.History?style=social)
+> 🧑‍💻 By [Stefan Maron](https://github.com/StefanMaron)
+
+Compare Business Central application code across sandbox versions to identify changes between releases.
+
 ## Administrative Tools
 
 > Tools for managing data, licenses, and administrative tasks in Business Central.
@@ -230,6 +244,20 @@ Advanced table editor for Business Central allowing efficient data manipulation.
 > 🧑‍💻 By [Stefano Demiliani](https://github.com/demiliani)
 
 MCP server that lets AI assistants (GitHub Copilot, Claude, Cursor) manage Business Central environments through the Administration Center API: environments, apps, updates, sessions, features and PTE uploads via natural language.
+
+### **[RecordDiff](https://github.com/rpshbhandari/RecordDiff)**
+
+![GitHub stars](https://img.shields.io/github/stars/rpshbhandari/RecordDiff?style=social)
+> 🧑‍💻 By [rpshbhandari](https://github.com/rpshbhandari)
+
+Take snapshots of setup tables and compare them across dates, companies, or environments to pinpoint configuration differences.
+
+### **[Business Central Health Check Tools](https://github.com/andywingate/D365BC-healthcheck-tools)**
+
+![GitHub stars](https://img.shields.io/github/stars/andywingate/D365BC-healthcheck-tools?style=social)
+> 🧑‍💻 By [andywingate](https://github.com/andywingate)
+
+Collect consistent evidence for technical health checks across Business Central implementations.
 
 ## Azure
 
@@ -327,6 +355,27 @@ Resources are organized alphabetically, matching the official Microsoft Docs TOC
 
 REST client with OAuth authentication for Business Central.
 
+### **[OCPF Business Central APIs V3](https://github.com/ajansari/ocpfBCAPIsV3)**
+
+![GitHub stars](https://img.shields.io/github/stars/ajansari/ocpfBCAPIsV3?style=social)
+> 🧑‍💻 By [AJ Ansari](https://github.com/ajansari)
+
+Explore a catalog of additional Business Central API endpoints and use their AL implementations as examples for custom APIs.
+
+### **[OData Query Validator](https://github.com/Code-Ninety/odata-query-validator)**
+
+![GitHub stars](https://img.shields.io/github/stars/Code-Ninety/odata-query-validator?style=social)
+> 🧑‍💻 By [Code-Ninety](https://github.com/Code-Ninety)
+
+Check OData queries before sending them and locate syntax errors with suggested corrections for Business Central, Dataverse, and SAP.
+
+### **[Pixelpanda.BusinessCentral](https://github.com/pixelpandaIO/Pixelpanda.BusinessCentral)**
+
+![GitHub stars](https://img.shields.io/github/stars/pixelpandaIO/Pixelpanda.BusinessCentral?style=social)
+> 🧑‍💻 By [pixelpandaIO](https://github.com/pixelpandaIO)
+
+Build strongly typed OData queries in .NET with built-in OAuth authentication, automatic paging, and retries for transient errors.
+
 ## Powershell
 
 > PowerShell modules and scripts for Business Central automation and management.
@@ -364,6 +413,13 @@ VS Code extension for synchronizing XLIFF translation files in Business Central 
 
 PowerShell module for synchronizing XLIFF translation files in Business Central projects.
 
+### **[PowerShell XLIFF Parser](https://github.com/n1erp/ps-xliffparser)**
+
+![GitHub stars](https://img.shields.io/github/stars/n1erp/ps-xliffparser?style=social)
+> 🧑‍💻 By [n1erp](https://github.com/n1erp)
+
+Import, synchronize, validate, and export XLIFF translation files with PowerShell, including generated Business Central .g.xlf files.
+
 ## Docker & DevOps
 
 > Resources for containerization, CI/CD pipelines, and DevOps practices.
@@ -383,6 +439,20 @@ The goal of this repository is to have information and documentation about the e
 
 Project Template for Microsoft Dynamics 365 Business Central
 
+### **[ALGoCtl](https://github.com/Freddy-DK/AlGoCtl)**
+
+![GitHub stars](https://img.shields.io/github/stars/Freddy-DK/AlGoCtl?style=social)
+> 🧑‍💻 By [Freddy-DK](https://github.com/Freddy-DK)
+
+Create AL-Go repositories from templates and update their system files from the command line.
+
+### **[Freddy's Kubernetes Helper](https://github.com/Freddy-DK/Fkh)**
+
+![GitHub stars](https://img.shields.io/github/stars/Freddy-DK/Fkh?style=social)
+> 🧑‍💻 By [Freddy-DK](https://github.com/Freddy-DK)
+
+Manage Business Central environments on Kubernetes for authorized GitHub users. The project uses the MIT License with the Commons Clause.
+
 ## Test Automation
 
 > Frameworks and examples for automated testing in Business Central.
@@ -401,6 +471,20 @@ Collections of examples used in my test automation classes for Dynamics 365 Busi
 
 A test framework for creating Feature-based tests using ATDD principles in Business Central.
 
+### **[BC Showroom](https://github.com/castordafonte/bc-showroom)**
+
+![GitHub stars](https://img.shields.io/github/stars/castordafonte/bc-showroom?style=social)
+> 🧑‍💻 By [castordafonte](https://github.com/castordafonte)
+
+Generate demo data for tables in installed extensions without writing a custom data generator.
+
+### **[Business Central AI-Powered QA](https://github.com/HocineBenbara/D365-BusinessCentral-AI-Powered-QA)**
+
+![GitHub stars](https://img.shields.io/github/stars/HocineBenbara/D365-BusinessCentral-AI-Powered-QA?style=social)
+> 🧑‍💻 By [HocineBenbara](https://github.com/HocineBenbara)
+
+Explore read-only UI tests for Business Central with Playwright, TypeScript, and a local language model running through Ollama.
+
 ## C/SIDE to AL
 
 > Tools for converting C/SIDE code to AL format.
@@ -411,6 +495,20 @@ A test framework for creating Feature-based tests using ATDD principles in Busin
 > 🧑‍💻 By [Erik Hougaard](https://github.com/hougaard)
 
 Uplifting for Dynamics 365 Business Central C/Side to AL data conversion
+
+### **[Cal2AL](https://github.com/n1erp/cal-2-al)**
+
+![GitHub stars](https://img.shields.io/github/stars/n1erp/cal-2-al?style=social)
+> 🧑‍💻 By [n1erp](https://github.com/n1erp)
+
+Convert Dynamics NAV C/AL objects exported as text or delta files into AL for Business Central.
+
+### **[C/AL to AL Migration Toolkit](https://github.com/n1erp/cal-to-al)**
+
+![GitHub stars](https://img.shields.io/github/stars/n1erp/cal-to-al?style=social)
+> 🧑‍💻 By [n1erp](https://github.com/n1erp)
+
+Convert C/AL objects to AL and migrate SQL data between databases from VS Code.
 
 ## Upgrades
 
@@ -505,6 +603,20 @@ Tool for uploading Business Central extensions to NuGet package repositories.
 
 Continuous Code Management System for Business Central - Tool for managing code changes and deployments.
 
+### **[AL Package Manager](https://github.com/Florian-Noever/al-package-manager)**
+
+![GitHub stars](https://img.shields.io/github/stars/Florian-Noever/al-package-manager?style=social)
+> 🧑‍💻 By [Florian-Noever](https://github.com/Florian-Noever)
+
+Browse Microsoft, AppSource, and private NuGet feeds to manage dependencies in AL projects.
+
+### **[BC NuGet Feeds](https://github.com/directions4partners/BcNuGetFeeds)**
+
+![GitHub stars](https://img.shields.io/github/stars/directions4partners/BcNuGetFeeds?style=social)
+> 🧑‍💻 By [directions4partners](https://github.com/directions4partners)
+
+Find NuGet feeds for Business Central apps and contact details for requesting access to private feeds.
+
 ## AI & Machine Learning
 
 > AI-powered tools and integrations for Business Central.
@@ -560,6 +672,34 @@ An outside-the-box way to see all of Microsoft Dynamics 365 Business Central at 
 
 Dozer groups Claude Code sessions by project folder in one window, even across multiple accounts. When working on several AL extensions at once, you can use the “Needs me” queue to jump straight to sessions waiting for your approval.
 
+### **[AL Dependency MCP Server](https://github.com/StefanMaron/AL-Dependency-MCP-Server)**
+
+![GitHub stars](https://img.shields.io/github/stars/StefanMaron/AL-Dependency-MCP-Server?style=social)
+> 🧑‍💻 By [Stefan Maron](https://github.com/StefanMaron)
+
+Give AI assistants access to symbols and dependencies from compiled AL packages through the Model Context Protocol (MCP).
+
+### **[AL Development Collection](https://github.com/javiarmesto/ALDC-AL-Development-Collection)**
+
+![GitHub stars](https://img.shields.io/github/stars/javiarmesto/ALDC-AL-Development-Collection?style=social)
+> 🧑‍💻 By [javiarmesto](https://github.com/javiarmesto)
+
+Use specialized agents, skills, and review workflows for AL development with Claude Code, GitHub Copilot CLI, or Codex CLI.
+
+### **[Copilot Credit Estimator](https://github.com/GmsoftDynamics/bc-copilot-credit-estimator)**
+
+![GitHub stars](https://img.shields.io/github/stars/GmsoftDynamics/bc-copilot-credit-estimator?style=social)
+> 🧑‍💻 By [GmsoftDynamics](https://github.com/GmsoftDynamics)
+
+Estimate monthly Copilot credit usage for Business Central agents before enabling them.
+
+### **[BC MCP Agent](https://github.com/joseport/bc-mcp-agent)**
+
+![GitHub stars](https://img.shields.io/github/stars/joseport/bc-mcp-agent?style=social)
+> 🧑‍💻 By [joseport](https://github.com/joseport)
+
+Use an MCP agent to compare pending purchase invoices with open purchase orders and flag discrepancies for review.
+
 ## Communication & Integration
 
 > Tools for external communication and API integrations.
@@ -591,6 +731,13 @@ Enhanced email logging functionality for Business Central.
 > 🧑‍💻 By [Byndit](https://github.com/byndit)
 
 Viewer for electronic invoices in Business Central.
+
+### **[Ponto Bank Feed for Business Central](https://github.com/appfabriek/business-central-ponto)**
+
+![GitHub stars](https://img.shields.io/github/stars/appfabriek/business-central-ponto?style=social)
+> 🧑‍💻 By [appfabriek](https://github.com/appfabriek)
+
+Import European bank accounts, balances, and transactions into Business Central through Ponto.
 
 ## Code Samples & Templates
 
@@ -644,6 +791,34 @@ Sample Business Central app demonstrating Mixed Reality integration with coffee 
 > 🧑‍💻 By [James Pearson](https://github.com/jimmymcp)
 
 Sample demonstrating how to access the clipboard from Business Central using JavaScript in the WebPageViewer control add-in.
+
+### **[BC Integration Patterns](https://github.com/rvision270-wq/bc-al-integration-patterns)**
+
+![GitHub stars](https://img.shields.io/github/stars/rvision270-wq/bc-al-integration-patterns?style=social)
+> 🧑‍💻 By [rvision270-wq](https://github.com/rvision270-wq)
+
+Learn how to use a transactional outbox to keep outbound integration requests consistent with Business Central transactions.
+
+### **[OCPF Business Central AL Patterns](https://github.com/ajansari/ocpfBCALPatterns)**
+
+![GitHub stars](https://img.shields.io/github/stars/ajansari/ocpfBCALPatterns?style=social)
+> 🧑‍💻 By [AJ Ansari](https://github.com/ajansari)
+
+Look up reusable AL patterns drawn from Business Central projects and adapt them to your own extensions.
+
+### **[AL Starter ControlAddIn](https://github.com/hougaard/AL-StarterControlAddIn)**
+
+![GitHub stars](https://img.shields.io/github/stars/hougaard/AL-StarterControlAddIn?style=social)
+> 🧑‍💻 By [Erik Hougaard](https://github.com/hougaard)
+
+Start a custom Business Central control add-in with a working example that connects AL to HTML, CSS, and JavaScript.
+
+### **[Resilient AL Import Service](https://github.com/andykurniadi/bc-resilient-al-import-service)**
+
+![GitHub stars](https://img.shields.io/github/stars/andykurniadi/bc-resilient-al-import-service?style=social)
+> 🧑‍💻 By [andykurniadi](https://github.com/andykurniadi)
+
+See how an AL extension imports item review data from CSV and records the outcome of each row for troubleshooting.
 
 ## Performance & Monitoring
 
@@ -789,6 +964,13 @@ Enables drag and drop functionality for FactBoxes in Business Central.
 
 WYSIWYG editor integration using Summernote for Business Central.
 
+### **[BC Waypoint](https://github.com/castordafonte/bc-waypoint)**
+
+![GitHub stars](https://img.shields.io/github/stars/castordafonte/bc-waypoint?style=social)
+> 🧑‍💻 By [castordafonte](https://github.com/castordafonte)
+
+Configure assisted setup wizards by defining their steps as data instead of coding each wizard separately.
+
 ## Development Tools
 
 > Tools and extensions that improve the development experience.
@@ -892,6 +1074,34 @@ Collection of development tools and utilities for Business Central developers.
 
 Fast, browser-based explorer for Microsoft Dynamics 365 Business Central .app packages.
 Browse objects, view source code, and visualize relationships — all in your browser, no backend required.
+
+### **[AL Table Visualizer](https://github.com/srenders/al-table-viz)**
+
+![GitHub stars](https://img.shields.io/github/stars/srenders/al-table-viz?style=social)
+> 🧑‍💻 By [srenders](https://github.com/srenders)
+
+Explore table relationships in an interactive diagram in VS Code, using AL source files or symbols from compiled .app packages.
+
+### **[ALCops Analyzers](https://github.com/ALCops/Analyzers)**
+
+![GitHub stars](https://img.shields.io/github/stars/ALCops/Analyzers?style=social)
+> 🧑‍💻 By [ALCops](https://github.com/ALCops)
+
+Check AL code for platform issues, formatting inconsistencies, and missing documentation with specialized analyzers.
+
+### **[AL Prettier](https://github.com/adrogin/al-prettier)**
+
+![GitHub stars](https://img.shields.io/github/stars/adrogin/al-prettier?style=social)
+> 🧑‍💻 By [Andrey Drogin](https://github.com/adrogin)
+
+Format AL source files with a Prettier plugin and its companion VS Code extension.
+
+### **[BC Table & Field Finder](https://github.com/n1erp/bc-table-field-finder)**
+
+![GitHub stars](https://img.shields.io/github/stars/n1erp/bc-table-field-finder?style=social)
+> 🧑‍💻 By [n1erp](https://github.com/n1erp)
+
+Search Business Central table and field metadata in a browser without opening an AL project.
 
 ## AL Development Tools
 
