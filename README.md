@@ -553,6 +553,13 @@ A benchmark for evaluating coding agents on real-world Business Central (AL) dev
 
 An outside-the-box way to see all of Microsoft Dynamics 365 Business Central at once: official docs, source code, Microsoft's guidelines, YouTube sessions and community blogs, woven into one cross-referenced knowledge base that AI agents can use as a source of truth and humans can travel through like a galaxy.
 
+### **[Dozer](https://github.com/waldo1001/waldo.Dozer)**
+
+![GitHub stars](https://img.shields.io/github/stars/waldo1001/waldo.Dozer?style=social)
+> 🧑‍💻 By [waldo](https://github.com/waldo1001)
+
+Dozer groups Claude Code sessions by project folder in one window, even across multiple accounts. When working on several AL extensions at once, you can use the “Needs me” queue to jump straight to sessions waiting for your approval.
+
 ## Communication & Integration
 
 > Tools for external communication and API integrations.
