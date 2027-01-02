@@ -10,7 +10,8 @@ if (!$body.Contains($nav)) {
 }
 $entries = foreach ($line in ($body -split '\r?\n')) {
     if ($line -match '^###? ([^*].*)$') { $category = $Matches[1] }
-    if ($line -match '^(?:> )?### \*\*\[(.+?)\]\((https://[^)]+)\)') {
+    # Related projects appear as bold list links under the primary entry.
+    if ($line -match '^(?:(?:> )?###|-) \*\*\[(.+?)\]\((https://[^)]+)\)') {
         $url = $Matches[2]
         $slug = $url -replace '^https://github.com/', ''
         if ($url -eq 'https://eos-solutions.github.io/Gordon') { $slug = 'EOS-Solutions/Gordon' }
