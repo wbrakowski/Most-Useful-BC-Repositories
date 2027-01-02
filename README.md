@@ -68,13 +68,6 @@ We're working to make the core application thinner, more extensible, and easier 
 
 Microsoft will ship the contributions in upcoming releases of Microsoft Dynamics 365 Business Central, where you'll get to enjoy the effect of your contributions.
 
-### **[BusinessCentralApps](https://github.com/microsoft/BusinessCentralApps)**
-
-![GitHub stars](https://img.shields.io/github/stars/microsoft/BusinessCentralApps?style=social)
-> 🧑‍💻 By [Microsoft](https://github.com/microsoft)
-
-This repository is where we (Microsoft) accept contributions to the Dynamics 365 Business Central application platform from the community. Together with the ALAppExtensions repository, this makes up the beginning to convert the entire business application platform from closed to open source. Microsoft does not yet develop on the application platform in this open GitHub repository; development still takes place in an internal repository. Accepted contributions by the community will get merged with Microsoft's code changes and released together in an upcoming release of the product.
-
 ### **[BCTech](https://github.com/microsoft/BCTech)**
 
 ![GitHub stars](https://img.shields.io/github/stars/microsoft/BCTech?style=social)
@@ -267,13 +260,6 @@ Collect consistent evidence for technical health checks across Business Central 
 
 > Integration tools and APIs for connecting Business Central with Azure services.
 
-### **[Azure Blob Storage API](https://github.com/cosmoconsult/D365BC-Blob-Storage-API)**
-
-![GitHub stars](https://img.shields.io/github/stars/cosmoconsult/D365BC-Blob-Storage-API?style=social)
-> 🧑‍💻 By [COSMO CONSULT](https://github.com/cosmoconsult)
-
-Open Source App for Microsoft Dynamics 365 Business Central to implement the Azure Blob Storage API.
-
 ### **[BC to ADLS](https://github.com/Bertverbeek4PS/bc2adls)**
 
 ![GitHub stars](https://img.shields.io/github/stars/Bertverbeek4PS/bc2adls?style=social)
@@ -404,11 +390,6 @@ Call the Business Central API from TypeScript without external dependencies. The
 ## Translations
 
 > Tools for managing multi-language support in Business Central.
-
-### **[AL Translate Tool](https://github.com/peikba/AL-Translate-Tool)**
-
-![GitHub stars](https://img.shields.io/github/stars/peikba/AL-Translate-Tool?style=social)
-> 🧑‍💻 By [Peik Bech-Andersen](https://github.com/peikba)
 
 ### **[XLIFF Sync](https://github.com/rvanbekkum/vsc-xliff-sync)**
 
@@ -600,10 +581,10 @@ More info at this blog post: <https://vld-nav.com/bc-pdf-viewer-full>
 
 Business Central Extension Manager - Tool for managing BC extensions.
 
-### **[BC NuGet Uploader](https://github.com/AidentErfurt/bc-nuget-uploader)**
+### **[BC NuGet Uploader](https://github.com/ACSG-BizApps/bc-nuget-uploader)**
 
-![GitHub stars](https://img.shields.io/github/stars/AidentErfurt/bc-nuget-uploader?style=social)
-> 🧑‍💻 By [Aident Erfurt](https://github.com/AidentErfurt)
+![GitHub stars](https://img.shields.io/github/stars/ACSG-BizApps/bc-nuget-uploader?style=social)
+> 🧑‍💻 By [ACSG-BizApps](https://github.com/ACSG-BizApps)
 
 Tool for uploading Business Central extensions to NuGet package repositories.
 
@@ -639,10 +620,10 @@ Package and deploy per-tenant extensions from VS Code. The dashboard shows multi
 
 > AI-powered tools and integrations for Business Central.
 
-### **[BC AI Reviewer](https://github.com/AidentErfurt/bc-ai-reviewer)**
+### **[BC AI Reviewer](https://github.com/ACSG-BizApps/bc-ai-reviewer)**
 
-![GitHub stars](https://img.shields.io/github/stars/AidentErfurt/bc-ai-reviewer?style=social)
-> 🧑‍💻 By [Aident Erfurt](https://github.com/AidentErfurt)
+![GitHub stars](https://img.shields.io/github/stars/ACSG-BizApps/bc-ai-reviewer?style=social)
+> 🧑‍💻 By [ACSG-BizApps](https://github.com/ACSG-BizApps)
 
 AI-powered code reviewer for Business Central AL code.
 
@@ -874,20 +855,6 @@ Tool for maximizing Business Central performance and efficiency.
 
 BCALToolbox is a collection of functions used when doing development in AL for Microsoft 365 Business Central
 
-### **[BC Standard Library](https://github.com/finnpedersenkazes/BC-Standard-Library)**
-
-![GitHub stars](https://img.shields.io/github/stars/finnpedersenkazes/BC-Standard-Library?style=social)
-> 🧑‍💻 By [Finn Pedersen](https://github.com/finnpedersenkazes)
-
-Standard library of commonly used functions and procedures for Business Central development.
-
-### **[BC Environment Interfaces](https://github.com/finnpedersenkazes/BC-Environment-Interfaces)**
-
-![GitHub stars](https://img.shields.io/github/stars/finnpedersenkazes/BC-Environment-Interfaces?style=social)
-> 🧑‍💻 By [Finn Pedersen](https://github.com/finnpedersenkazes)
-
-Interface definitions for Business Central environment management.
-
 ### **[OpenFeature for AL](https://github.com/thetanz/OpenFeature-al)**
 
 ![GitHub stars](https://img.shields.io/github/stars/thetanz/OpenFeature-al?style=social)
@@ -901,20 +868,6 @@ OpenFeature implementation for Business Central AL, enabling feature flag manage
 > 🧑‍💻 By [Andrey Drogin](https://github.com/adrogin)
 
 Visual components and controls for Business Central.
-
-### **[BC Basic Subscription](https://github.com/finnpedersenkazes/BC-Basic-Subscription)**
-
-![GitHub stars](https://img.shields.io/github/stars/finnpedersenkazes/BC-Basic-Subscription?style=social)
-> 🧑‍💻 By [Finn Pedersen](https://github.com/finnpedersenkazes)
-
-Basic subscription management functionality for Business Central.
-
-### **[Business Central Apps](https://github.com/walter75-Consulting/Business-Central-Apps)**
-
-![GitHub stars](https://img.shields.io/github/stars/walter75-Consulting/Business-Central-Apps?style=social)
-> 🧑‍💻 By [Walter75 Consulting](https://github.com/walter75-Consulting)
-
-Collection of Business Central applications and extensions.
 
 ### **[Parallel Worker for BC](https://github.com/Drakonian/parallel-worker-bc)**
 
@@ -1085,10 +1038,10 @@ Tool for generating API objects from JSON/XML structures for Business Central.
 
 Collection of development tools and utilities for Business Central developers.
 
-### **[BC Object Designer](https://github.com/taher-el-mehdi/bc-object-designer)**
+### **[BC Object Designer](https://github.com/n1erp/bc-object-designer)**
 
-![GitHub stars](https://img.shields.io/github/stars/taher-el-mehdi/bc-object-designer?style=social)
-> 🧑‍💻 By [taher-el-mehdi](https://github.com/taher-el-mehdi)
+![GitHub stars](https://img.shields.io/github/stars/n1erp/bc-object-designer?style=social)
+> 🧑‍💻 By [n1erp](https://github.com/n1erp)
 
 Fast, browser-based explorer for Microsoft Dynamics 365 Business Central .app packages.
 Browse objects, view source code, and visualize relationships — all in your browser, no backend required.
@@ -1361,9 +1314,9 @@ Efficiently automate test cases in Dynamics NAV and Business Central.
 <!-- popularity:start -->
 ## Popularity
 
-[Browse by category](#categories) · 169 repositories · GitHub stars on 2027-01-02
+[Browse by category](#categories) · 162 repositories · GitHub stars on 2027-01-02
 
-Ties are sorted by repository name. A dash means the star count was unavailable.
+Ties are sorted by repository name.
 
 | Rank | Stars | Repository | Category |
 | ---: | ---: | :--- | :--- |
@@ -1453,7 +1406,7 @@ Ties are sorted by repository name. A dash means the star count was unavailable.
 | 84 | 14 | [jimmymcp/al-test-runner](https://github.com/jimmymcp/al-test-runner) | Development Tools |
 | 85 | 14 | [SShadowS/LethAL](https://github.com/SShadowS/LethAL) | AL Development Tools |
 | 86 | 13 | [demiliani/D365BCAdminMCP](https://github.com/demiliani/D365BCAdminMCP) | Administrative Tools |
-| 87 | 12 | [AidentErfurt/bc-ai-reviewer](https://github.com/AidentErfurt/bc-ai-reviewer) | AI & Machine Learning |
+| 87 | 12 | [ACSG-BizApps/bc-ai-reviewer](https://github.com/ACSG-BizApps/bc-ai-reviewer) | AI & Machine Learning |
 | 88 | 12 | [microsoft/bcsamples-bingmaps.appsource](https://github.com/microsoft/bcsamples-bingmaps.appsource) | Code Samples & Templates |
 | 89 | 12 | [waldo1001/ALExtensionPack](https://github.com/waldo1001/ALExtensionPack) | Development Tools |
 | 90 | 11 | [directions4partners/BcNuGetFeeds](https://github.com/directions4partners/BcNuGetFeeds) | Package & Extension Management |
@@ -1497,7 +1450,7 @@ Ties are sorted by repository name. A dash means the star count was unavailable.
 | 128 | 2 | [frottke/bc-telemetry-event-ids](https://github.com/frottke/bc-telemetry-event-ids) | Informational |
 | 129 | 2 | [OpenBusinessCentralApps/The-Things-Stack-API](https://github.com/OpenBusinessCentralApps/The-Things-Stack-API) | Communication & Integration |
 | 130 | 2 | [wbrakowski/Repro-Kit](https://github.com/wbrakowski/Repro-Kit) | Administrative Tools |
-| 131 | 1 | [AidentErfurt/bc-nuget-uploader](https://github.com/AidentErfurt/bc-nuget-uploader) | Package & Extension Management |
+| 131 | 1 | [ACSG-BizApps/bc-nuget-uploader](https://github.com/ACSG-BizApps/bc-nuget-uploader) | Package & Extension Management |
 | 132 | 1 | [byndit/BeyondAnonymizer](https://github.com/byndit/BeyondAnonymizer) | Data Privacy & Security |
 | 133 | 1 | [byndit/E-Invoice-Viewer](https://github.com/byndit/E-Invoice-Viewer) | Communication & Integration |
 | 134 | 1 | [dam-pav/BC-Dev-Toolset](https://github.com/dam-pav/BC-Dev-Toolset) | Development Tools |
@@ -1528,14 +1481,7 @@ Ties are sorted by repository name. A dash means the star count was unavailable.
 | 159 | 0 | [saladusaladim/bc-deploy](https://github.com/saladusaladim/bc-deploy) | Package & Extension Management |
 | 160 | 0 | [srenders/al-table-viz](https://github.com/srenders/al-table-viz) | Development Tools |
 | 161 | 0 | [SShadowS/al-perf](https://github.com/SShadowS/al-perf) | AL Development Tools |
-| 162 | 0 | [taher-el-mehdi/bc-object-designer](https://github.com/taher-el-mehdi/bc-object-designer) | Development Tools |
-| — | — | [cosmoconsult/D365BC-Blob-Storage-API](https://github.com/cosmoconsult/D365BC-Blob-Storage-API) | Azure |
-| — | — | [finnpedersenkazes/BC-Basic-Subscription](https://github.com/finnpedersenkazes/BC-Basic-Subscription) | Libraries & Utilities |
-| — | — | [finnpedersenkazes/BC-Environment-Interfaces](https://github.com/finnpedersenkazes/BC-Environment-Interfaces) | Libraries & Utilities |
-| — | — | [finnpedersenkazes/BC-Standard-Library](https://github.com/finnpedersenkazes/BC-Standard-Library) | Libraries & Utilities |
-| — | — | [microsoft/BusinessCentralApps](https://github.com/microsoft/BusinessCentralApps) | Microsoft |
-| — | — | [peikba/AL-Translate-Tool](https://github.com/peikba/AL-Translate-Tool) | Translations |
-| — | — | [walter75-Consulting/Business-Central-Apps](https://github.com/walter75-Consulting/Business-Central-Apps) | Libraries & Utilities |
+| 162 | 0 | [n1erp/bc-object-designer](https://github.com/n1erp/bc-object-designer) | Development Tools |
 
 [Back to categories](#categories) · [Refresh this list with PowerShell 7 and GitHub CLI](Update-Popularity.ps1)
 <!-- popularity:end -->
