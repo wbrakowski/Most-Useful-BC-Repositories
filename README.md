@@ -380,6 +380,13 @@ Check OData queries before sending them and locate syntax errors with suggested 
 
 Build strongly typed OData queries in .NET with built-in OAuth authentication, automatic paging, and retries for transient errors.
 
+### **[BC API Toolkit](https://github.com/nourkh1/bc-api-toolkit)**
+
+![GitHub stars](https://img.shields.io/github/stars/nourkh1/bc-api-toolkit?style=social)
+> 🧑‍💻 By [nourkh1](https://github.com/nourkh1)
+
+Call the Business Central API from TypeScript without external dependencies. The client handles authentication, pagination, throttling, retries, and OData query construction.
+
 ## Powershell
 
 > PowerShell modules and scripts for Business Central automation and management.
@@ -620,6 +627,13 @@ Browse Microsoft, AppSource, and private NuGet feeds to manage dependencies in A
 > 🧑‍💻 By [directions4partners](https://github.com/directions4partners)
 
 Find NuGet feeds for Business Central apps and contact details for requesting access to private feeds.
+
+### **[BC Deploy](https://github.com/saladusaladim/bc-deploy)**
+
+![GitHub stars](https://img.shields.io/github/stars/saladusaladim/bc-deploy?style=social)
+> 🧑‍💻 By [saladusaladim](https://github.com/saladusaladim)
+
+Package and deploy per-tenant extensions from VS Code. The dashboard shows multiple environments and resolves dependencies before uploading apps in installation order.
 
 ## AI & Machine Learning
 
@@ -1107,6 +1121,13 @@ Format AL source files with a Prettier plugin and its companion VS Code extensio
 
 Search Business Central table and field metadata in a browser without opening an AL project.
 
+### **[C/AL Language Support](https://github.com/retro-nav/vscode-cal-language-support)**
+
+![GitHub stars](https://img.shields.io/github/stars/retro-nav/vscode-cal-language-support?style=social)
+> 🧑‍💻 By [retro-nav](https://github.com/retro-nav)
+
+Navigate and check exported NAV objects in VS Code without a NAV server or database. The cal-check command also detects new errors on a build server.
+
 ## AL Development Tools
 
 > Better tools for Business Central developers. Open source, built by people who use them every day. Business Central development deserves better tooling than it has. Fast tests. Real language analysis. Editors that understand AL. Profilers that point at the actual problem. Some of that means building things that did not exist yet. Some of it means finding out that a limit everyone works around was only ever an assumption. These are the tools that came out of that. Built by Stefan Maron and Torben Leth, with contributions from the Business Central community. Issues and pull requests are welcome on any repository. Site - https://aldev.tools/.
@@ -1340,7 +1361,7 @@ Efficiently automate test cases in Dynamics NAV and Business Central.
 <!-- popularity:start -->
 ## Popularity
 
-[Browse by category](#categories) · 166 repositories · GitHub stars on 2026-12-28
+[Browse by category](#categories) · 169 repositories · GitHub stars on 2027-01-02
 
 Ties are sorted by repository name. A dash means the star count was unavailable.
 
@@ -1348,28 +1369,28 @@ Ties are sorted by repository name. A dash means the star count was unavailable.
 | ---: | ---: | :--- | :--- |
 | 1 | 983 | [microsoft/ALAppExtensions](https://github.com/microsoft/ALAppExtensions) | Microsoft |
 | 2 | 892 | [microsoft/AL](https://github.com/microsoft/AL) | Microsoft |
-| 3 | 751 | [microsoft/BCTech](https://github.com/microsoft/BCTech) | Microsoft |
-| 4 | 749 | [microsoft/BCApps](https://github.com/microsoft/BCApps) | Microsoft |
-| 5 | 521 | [microsoft/AL-Go](https://github.com/microsoft/AL-Go) | Microsoft |
-| 6 | 490 | [StefanMaron/MSDyn365BC.Code.History](https://github.com/StefanMaron/MSDyn365BC.Code.History) | Informational |
+| 3 | 752 | [microsoft/BCTech](https://github.com/microsoft/BCTech) | Microsoft |
+| 4 | 750 | [microsoft/BCApps](https://github.com/microsoft/BCApps) | Microsoft |
+| 5 | 523 | [microsoft/AL-Go](https://github.com/microsoft/AL-Go) | Microsoft |
+| 6 | 491 | [StefanMaron/MSDyn365BC.Code.History](https://github.com/StefanMaron/MSDyn365BC.Code.History) | Informational |
 | 7 | 464 | [microsoft/navcontainerhelper](https://github.com/microsoft/navcontainerhelper) | Microsoft |
-| 8 | 261 | [microsoft/BCQuality](https://github.com/microsoft/BCQuality) | Microsoft |
+| 8 | 262 | [microsoft/BCQuality](https://github.com/microsoft/BCQuality) | Microsoft |
 | 9 | 210 | [microsoft/alguidelines](https://github.com/microsoft/alguidelines) | Microsoft |
 | 10 | 194 | [hougaard/Youtube-Video-Sources](https://github.com/hougaard/Youtube-Video-Sources) | Learning Resources |
 | 11 | 183 | [Drakonian/data-editor-for-bc](https://github.com/Drakonian/data-editor-for-bc) | Administrative Tools |
 | 12 | 175 | [Bertverbeek4PS/bc2adls](https://github.com/Bertverbeek4PS/bc2adls) | Azure |
 | 13 | 169 | [MicrosoftDocs/dynamics365smb-devitpro-pb](https://github.com/MicrosoftDocs/dynamics365smb-devitpro-pb) | Microsoft |
 | 14 | 156 | [MicrosoftDocs/dynamics365smb-docs](https://github.com/MicrosoftDocs/dynamics365smb-docs) | Microsoft |
-| 15 | 131 | [mynavblog/ALForBeginners](https://github.com/mynavblog/ALForBeginners) | Learning Resources |
+| 15 | 130 | [mynavblog/ALForBeginners](https://github.com/mynavblog/ALForBeginners) | Learning Resources |
 | 16 | 118 | [javiarmesto/ALDC-AL-Development-Collection](https://github.com/javiarmesto/ALDC-AL-Development-Collection) | AI & Machine Learning |
 | 17 | 110 | [StefanMaron/BusinessCentral.LinterCop](https://github.com/StefanMaron/BusinessCentral.LinterCop) | Development Tools |
 | 18 | 92 | [directions4partners/CCMS](https://github.com/directions4partners/CCMS) | Package & Extension Management |
 | 19 | 90 | [waldo1001/Cloud.Ready.Software.PowerShell](https://github.com/waldo1001/Cloud.Ready.Software.PowerShell) | Powershell |
 | 20 | 79 | [StefanMaron/AL-Dependency-MCP-Server](https://github.com/StefanMaron/AL-Dependency-MCP-Server) | AI & Machine Learning |
 | 21 | 69 | [microsoft/nav-arm-templates](https://github.com/microsoft/nav-arm-templates) | Azure |
-| 22 | 62 | [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner) | AL Development Tools |
-| 23 | 62 | [HodorNV/ALOps](https://github.com/HodorNV/ALOps) | Docker & DevOps |
-| 24 | 62 | [microsoft/BC-Bench](https://github.com/microsoft/BC-Bench) | AI & Machine Learning |
+| 22 | 64 | [microsoft/BC-Bench](https://github.com/microsoft/BC-Bench) | AI & Machine Learning |
+| 23 | 63 | [aldevtools/BusinessCentral.AL.Runner](https://github.com/aldevtools/BusinessCentral.AL.Runner) | AL Development Tools |
+| 24 | 62 | [HodorNV/ALOps](https://github.com/HodorNV/ALOps) | Docker & DevOps |
 | 25 | 61 | [anzwdev/al-code-outline](https://github.com/anzwdev/al-code-outline) | Development Tools |
 | 26 | 57 | [MicrosoftLearning/MB-800-Business-Central-Functional-Consultant](https://github.com/MicrosoftLearning/MB-800-Business-Central-Functional-Consultant) | Learning Resources |
 | 27 | 56 | [SShadowS/business-central-mcp](https://github.com/SShadowS/business-central-mcp) | AL Development Tools |
@@ -1387,8 +1408,8 @@ Ties are sorted by repository name. A dash means the star count was unavailable.
 | 39 | 43 | [martonsagi/al-object-designer](https://github.com/martonsagi/al-object-designer) | Development Tools |
 | 40 | 42 | [wbrakowski/Record-Deletion-Tool](https://github.com/wbrakowski/Record-Deletion-Tool) | Administrative Tools |
 | 41 | 41 | [rstefanetti/AL-Code-Samples-Education](https://github.com/rstefanetti/AL-Code-Samples-Education) | Learning Resources |
-| 42 | 40 | [microsoft/bcsamples-takeorder](https://github.com/microsoft/bcsamples-takeorder) | Code Samples & Templates |
-| 43 | 38 | [aldevtools/MsDyn365Bc.On.Linux](https://github.com/aldevtools/MsDyn365Bc.On.Linux) | AL Development Tools |
+| 42 | 40 | [aldevtools/MsDyn365Bc.On.Linux](https://github.com/aldevtools/MsDyn365Bc.On.Linux) | AL Development Tools |
+| 43 | 40 | [microsoft/bcsamples-takeorder](https://github.com/microsoft/bcsamples-takeorder) | Code Samples & Templates |
 | 44 | 38 | [rvanbekkum/vsc-xliff-sync](https://github.com/rvanbekkum/vsc-xliff-sync) | Translations |
 | 45 | 38 | [vjekob/al-objid](https://github.com/vjekob/al-objid) | Development Tools |
 | 46 | 37 | [MicrosoftLearning/MB-820-Business-Central-Developer-Certification](https://github.com/MicrosoftLearning/MB-820-Business-Central-Developer-Certification) | Learning Resources |
@@ -1415,8 +1436,8 @@ Ties are sorted by repository name. A dash means the star count was unavailable.
 | 67 | 23 | [PacktPublishing/Dynamics-365-Business-Central-Development-Quick-Start-Guide](https://github.com/PacktPublishing/Dynamics-365-Business-Central-Development-Quick-Start-Guide) | Books |
 | 68 | 23 | [StefanMaron/BusinessCentral.Sentinel](https://github.com/StefanMaron/BusinessCentral.Sentinel) | Informational |
 | 69 | 23 | [thatnavguy/BC-Prompt-Kit](https://github.com/thatnavguy/BC-Prompt-Kit) | AI & Machine Learning |
-| 70 | 21 | [ajkauffmann/PDFViewer](https://github.com/ajkauffmann/PDFViewer) | PDF Tools |
-| 71 | 21 | [waldo1001/waldo.BCObservatory](https://github.com/waldo1001/waldo.BCObservatory) | AI & Machine Learning |
+| 70 | 22 | [waldo1001/waldo.BCObservatory](https://github.com/waldo1001/waldo.BCObservatory) | AI & Machine Learning |
+| 71 | 21 | [ajkauffmann/PDFViewer](https://github.com/ajkauffmann/PDFViewer) | PDF Tools |
 | 72 | 20 | [fluxxus-nl/ATDD.TestScriptor](https://github.com/fluxxus-nl/ATDD.TestScriptor) | Test Automation |
 | 73 | 20 | [SimonOfHH/D365BCAppHelper](https://github.com/SimonOfHH/D365BCAppHelper) | Powershell |
 | 74 | 19 | [ALCops/Analyzers](https://github.com/ALCops/Analyzers) | Development Tools |
@@ -1444,20 +1465,20 @@ Ties are sorted by repository name. A dash means the star count was unavailable.
 | 96 | 9 | [andywingate/D365BC-vibe-page-scripting](https://github.com/andywingate/D365BC-vibe-page-scripting) | Scripting & Automation |
 | 97 | 9 | [Drakonian/summernote-wysiwyg-bc](https://github.com/Drakonian/summernote-wysiwyg-bc) | UI/UX Extensions |
 | 98 | 9 | [PacktPublishing/Copilots-and-Agents-for-Dynamics-365-Business-Central](https://github.com/PacktPublishing/Copilots-and-Agents-for-Dynamics-365-Business-Central) | Books |
-| 99 | 9 | [tryal-dev/tasks](https://github.com/tryal-dev/tasks) | Learning Resources |
-| 100 | 8 | [hougaard/AL-StarterControlAddIn](https://github.com/hougaard/AL-StarterControlAddIn) | Code Samples & Templates |
-| 101 | 8 | [microsoft/bcsamples-CoffeeMR](https://github.com/microsoft/bcsamples-CoffeeMR) | Code Samples & Templates |
-| 102 | 8 | [nocubicles/bc-handwritten-signatures](https://github.com/nocubicles/bc-handwritten-signatures) | Signatures |
-| 103 | 8 | [PacktPublishing/Programming-Microsoft-Dynamics-365-Business-Central-Seventh-Edition](https://github.com/PacktPublishing/Programming-Microsoft-Dynamics-365-Business-Central-Seventh-Edition) | Books |
-| 104 | 8 | [StefanMaron/BusinessCentral.DbReader](https://github.com/StefanMaron/BusinessCentral.DbReader) | AL Development Tools |
+| 99 | 9 | [StefanMaron/BusinessCentral.DbReader](https://github.com/StefanMaron/BusinessCentral.DbReader) | AL Development Tools |
+| 100 | 9 | [tryal-dev/tasks](https://github.com/tryal-dev/tasks) | Learning Resources |
+| 101 | 8 | [hougaard/AL-StarterControlAddIn](https://github.com/hougaard/AL-StarterControlAddIn) | Code Samples & Templates |
+| 102 | 8 | [microsoft/bcsamples-CoffeeMR](https://github.com/microsoft/bcsamples-CoffeeMR) | Code Samples & Templates |
+| 103 | 8 | [nocubicles/bc-handwritten-signatures](https://github.com/nocubicles/bc-handwritten-signatures) | Signatures |
+| 104 | 8 | [PacktPublishing/Programming-Microsoft-Dynamics-365-Business-Central-Seventh-Edition](https://github.com/PacktPublishing/Programming-Microsoft-Dynamics-365-Business-Central-Seventh-Edition) | Books |
 | 105 | 7 | [AndreasRascher/RDLCReport_CustomCode](https://github.com/AndreasRascher/RDLCReport_CustomCode) | Reports |
 | 106 | 7 | [byndit/BeyondAL](https://github.com/byndit/BeyondAL) | Development Tools |
 | 107 | 7 | [mmilince/bc-maximizer](https://github.com/mmilince/bc-maximizer) | Performance & Monitoring |
 | 108 | 7 | [SShadowS/al-sem](https://github.com/SShadowS/al-sem) | AL Development Tools |
 | 109 | 6 | [adrogin/al-prettier](https://github.com/adrogin/al-prettier) | Development Tools |
-| 110 | 6 | [hougaard/Uplifting](https://github.com/hougaard/Uplifting) | C/SIDE to AL |
-| 111 | 6 | [megel/MSDyn365BC-15-Template](https://github.com/megel/MSDyn365BC-15-Template) | Docker & DevOps |
-| 112 | 5 | [aldevtools/BusinessCentral.AL.Language.Tests](https://github.com/aldevtools/BusinessCentral.AL.Language.Tests) | AL Development Tools |
+| 110 | 6 | [aldevtools/BusinessCentral.AL.Language.Tests](https://github.com/aldevtools/BusinessCentral.AL.Language.Tests) | AL Development Tools |
+| 111 | 6 | [hougaard/Uplifting](https://github.com/hougaard/Uplifting) | C/SIDE to AL |
+| 112 | 6 | [megel/MSDyn365BC-15-Template](https://github.com/megel/MSDyn365BC-15-Template) | Docker & DevOps |
 | 113 | 5 | [byndit/BeyondMailLog](https://github.com/byndit/BeyondMailLog) | Communication & Integration |
 | 114 | 5 | [Drakonian/suggest-payment-terms-with-ai](https://github.com/Drakonian/suggest-payment-terms-with-ai) | AI & Machine Learning |
 | 115 | 5 | [wbrakowski/Table-Editor](https://github.com/wbrakowski/Table-Editor) | Administrative Tools |
@@ -1499,12 +1520,15 @@ Ties are sorted by repository name. A dash means the star count was unavailable.
 | 151 | 0 | [joseport/bc-mcp-agent](https://github.com/joseport/bc-mcp-agent) | AI & Machine Learning |
 | 152 | 0 | [n1erp/bc-table-field-finder](https://github.com/n1erp/bc-table-field-finder) | Development Tools |
 | 153 | 0 | [n1erp/ps-xliffparser](https://github.com/n1erp/ps-xliffparser) | Translations |
-| 154 | 0 | [pixelpandaIO/Pixelpanda.BusinessCentral](https://github.com/pixelpandaIO/Pixelpanda.BusinessCentral) | Webservices |
-| 155 | 0 | [rpshbhandari/RecordDiff](https://github.com/rpshbhandari/RecordDiff) | Administrative Tools |
-| 156 | 0 | [rvision270-wq/bc-al-integration-patterns](https://github.com/rvision270-wq/bc-al-integration-patterns) | Code Samples & Templates |
-| 157 | 0 | [srenders/al-table-viz](https://github.com/srenders/al-table-viz) | Development Tools |
-| 158 | 0 | [SShadowS/al-perf](https://github.com/SShadowS/al-perf) | AL Development Tools |
-| 159 | 0 | [taher-el-mehdi/bc-object-designer](https://github.com/taher-el-mehdi/bc-object-designer) | Development Tools |
+| 154 | 0 | [nourkh1/bc-api-toolkit](https://github.com/nourkh1/bc-api-toolkit) | Webservices |
+| 155 | 0 | [pixelpandaIO/Pixelpanda.BusinessCentral](https://github.com/pixelpandaIO/Pixelpanda.BusinessCentral) | Webservices |
+| 156 | 0 | [retro-nav/vscode-cal-language-support](https://github.com/retro-nav/vscode-cal-language-support) | Development Tools |
+| 157 | 0 | [rpshbhandari/RecordDiff](https://github.com/rpshbhandari/RecordDiff) | Administrative Tools |
+| 158 | 0 | [rvision270-wq/bc-al-integration-patterns](https://github.com/rvision270-wq/bc-al-integration-patterns) | Code Samples & Templates |
+| 159 | 0 | [saladusaladim/bc-deploy](https://github.com/saladusaladim/bc-deploy) | Package & Extension Management |
+| 160 | 0 | [srenders/al-table-viz](https://github.com/srenders/al-table-viz) | Development Tools |
+| 161 | 0 | [SShadowS/al-perf](https://github.com/SShadowS/al-perf) | AL Development Tools |
+| 162 | 0 | [taher-el-mehdi/bc-object-designer](https://github.com/taher-el-mehdi/bc-object-designer) | Development Tools |
 | — | — | [cosmoconsult/D365BC-Blob-Storage-API](https://github.com/cosmoconsult/D365BC-Blob-Storage-API) | Azure |
 | — | — | [finnpedersenkazes/BC-Basic-Subscription](https://github.com/finnpedersenkazes/BC-Basic-Subscription) | Libraries & Utilities |
 | — | — | [finnpedersenkazes/BC-Environment-Interfaces](https://github.com/finnpedersenkazes/BC-Environment-Interfaces) | Libraries & Utilities |
